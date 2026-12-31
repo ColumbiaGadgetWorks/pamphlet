@@ -111,6 +111,7 @@ yard sign is `scripts/make_yard_sign.py`. Edit there and rebuild:
 ```bash
 pip install -r requirements.txt   # QR codes, yard sign geometry
 npm install            # playwright, for rendering to PDF
+npx playwright install chromium   # once per computer: the browser it renders with
 ./build.sh
 ```
 

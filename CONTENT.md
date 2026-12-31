@@ -41,7 +41,7 @@ Added:
 
 ## Check before printing
 
-- [ ] **columbiagadgetworks.org/links is live.** The pamphlet and business card both print it; it comes from the website `/links` page PR.
+- [ ] **columbiagadgetworks.org/links opens.** The pamphlet and business card both print it. The page is in the website; check it once before printing.
 - [ ] **SawStop photo.** The woodshop card still uses the general woodshop photo. Save a real photo of the shop's SawStop as `assets/photos/sawstop.jpg`, change the woodshop `<img>` in `pamphlet.html` to point at it, and rebuild.
 
 - [x] **Discord invite** `discord.gg/yjpeBrAjuR` is set to never expire.
